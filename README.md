@@ -8,6 +8,7 @@
 
 | 报告 | 客户 | 日期 |
 |---|---|---|
+| [益生菌新品 · 直播冷启动投放诊断（对客版）· 素材竞争力/eCPM 根因 + 版位结构 + 创意诊断 + P0-P2 行动](reports/probiotic-livecoldstart-guangzhou-maiyai-2026-12/) | 广州麦优 | 2026-12-18 |
 | [NYO3 / 逢时生物 · 品牌视频号互选投放复盘 & 如翼资产诊断（双产品达人种草 / 二推加热 / 5R资产 / 心智洞察）](reports/nyo3-mutual-review-2026-12/) | NYO3 / 逢时生物 | 2026-12-16 |
 | [海外保健食品行业大盘分析（近90天·对客版）· 三链路效率基准 / 成分机会 / 冷启动SOP / 三案例](reports/overseas-supplement-dapan-90d-2026-12/) | 行业通用 | 2026-12-15 |
 | [汤臣倍健 · 星钻钙账户诊断与素材深度分析](reports/tangchen-xingzuan-calcium-diagnosis/) | 汤臣倍健 | 2026-12-09 |
